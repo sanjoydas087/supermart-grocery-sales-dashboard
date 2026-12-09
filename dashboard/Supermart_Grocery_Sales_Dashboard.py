@@ -40,7 +40,7 @@ from sklearn.preprocessing import OneHotEncoder, OrdinalEncoder, StandardScaler
 warnings.filterwarnings("ignore")
 st.set_page_config(page_title="SapphireIQ | Supermart Executive BI", page_icon="🛒", layout="wide")
 
-DATA_PATH = Path(__file__).parent / "supermart.csv"
+DATA_PATH = Path(__file__).parent / "Supermart Grocery Sales - Retail Analytics Dataset.csv"
 BLUE, TEAL, ORANGE, RED, GREEN = "#0078D4", "#038387", "#CA5010", "#D13438", "#107C10"
 CATEGORICAL = ["Category", "Sub Category", "City", "Region"]
 REQUIRED = ["Order ID", "Order Date", "Category", "Sub Category", "City", "Region", "Sales", "Discount", "Profit"]
