@@ -3,7 +3,7 @@
 **Student:** Sanjoy Das  |  **Tool used:** [Python (Streamlit, Pandas, Plotly, scikit-learn)]
 ## 1. Project overview
 [SapphireIQ asked for a dashboard that shows how a grocery retailer is performing on sales, products, profit and discounts, and geography. This project turns the Supermart Grocery Sales file into an interactive Streamlit dashboard for the management team, with a short insight and a suggested action beside every chart]
-## 2. Dataset
+## 2. Dataset 
 [ 9,994 rows and 11 columns (Order ID, Customer Name, Category, Sub Category, City, Order Date, Region, Sales, Discount, Profit, State).
 - **Date range:** 3 Jan 2015 to 30 Dec 2018.
 - **Coverage:** 7 categories, 23 sub-categories, 24 cities, 5 regions and one state (Tamil Nadu).]
